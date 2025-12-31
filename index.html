@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(-45deg,#141e30,#243b55,#000428,#004e92);
+    background-size:400% 400%;
+    animation:bgMove 10s ease infinite;
+    padding:20px;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+.card{
+    width:100%;
+    max-width:900px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(16px);
+    border-radius:22px;
+    padding:35px;
+    box-shadow:0 25px 45px rgba(0,0,0,0.45);
+    animation:cardEntry 1.5s ease;
+}
+
+@keyframes cardEntry{
+    from{opacity:0; transform:translateY(70px) scale(0.95);}
+    to{opacity:1; transform:translateY(0) scale(1);}
+}
+
+h1{
+    text-align:center;
+    color:#fff;
+    font-size:2.6rem;
+    margin-bottom:30px;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 10px #fff;}
+    to{text-shadow:0 0 30px #00eaff;}
+}
+
+.message{
+    background:rgba(255,255,255,0.2);
+    padding:22px;
+    border-radius:16px;
+    margin-bottom:22px;
+    color:#fff;
+    animation:fadeUp 1.4s ease;
+    transition:0.4s;
+}
+
+.message:hover{
+    transform:translateY(-8px) scale(1.03);
+    box-shadow:0 15px 30px rgba(0,0,0,0.5);
+}
+
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(35px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.message h2{
+    color:#ffd700;
+    margin-bottom:12px;
+}
+
+.message p{
+    line-height:1.8;
+    font-size:1.05rem;
+}
+
+.footer{
+    text-align:center;
+    color:#fff;
+    margin-top:25px;
+    opacity:0.85;
+    font-size:0.95rem;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>✨ Happy New Year 2026 ✨</h1>
+
+    <div class="message">
+        <h2>💖 Sakshi Didi</h2>
+        <p>
+            Didi, 2025 me mujhse jo bhi galtiyan hui ya jo baatein aapko
+            buri lagi ho, un sab ke liye dil se maafi chahta hoon 🙏  
+            2026 aapke jeevan me khushiyan, shanti aur success lekar aaye.
+            Aap hamesha muskurati raho 💐
+        </p>
+    </div>
+
+    <div class="message">
+        <h2>🌸 Nish (Choti Behen)</h2>
+        <p>
+            Behen, agar meri kisi baat ya behaviour se tumhe dukh mila ho,
+            toh please mujhe maaf kar dena ❤️  
+            2026 tumhare sapno ko poora kare,
+            aur tumhari life hamesha bright rahe ✨
+        </p>
+    </div>
+
+    <div class="message">
+        <h2>🤝 Dhaval (Friend)</h2>
+        <p>
+            Dost, naye saal 2026 ki tumhe dher saari badhai 🎉  
+            Ye saal tumhare liye growth, success aur strong friendship lekar aaye.
+            Hamesha positive rehna 💪
+        </p>
+    </div>
+
+    <div class="footer">
+        Made with ❤️ | Welcome 2026
+    </div>
+</div>
+
+</body>
+</html>
